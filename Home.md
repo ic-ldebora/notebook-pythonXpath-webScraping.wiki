@@ -1,0 +1,1 @@
+Notes taken on a web scraping basics course using Python and Xpath.
